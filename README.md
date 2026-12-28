@@ -18,7 +18,7 @@ Your code is yours alone: don't share it. If it leaks, ask 6labs for a new one.
 
 ## What is sent to 6labs
 
-When Claude looks something up, it sends search words for your question and your auth code to the 6labs server. The rest of your chat and your files are not sent. 6labs logs that a search was made with your code, but not the search words.
+When Claude looks something up, it sends search words for your question and your auth code to the 6labs server. The rest of your chat and your files are not sent. 6labs records the search words, the name of your code and which results came back, and keeps them for up to 90 days. We use them to improve the research and to run the service. Leave out anything confidential.
 
 ## What this version does not do
 
