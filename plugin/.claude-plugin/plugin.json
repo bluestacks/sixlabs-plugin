@@ -1,0 +1,29 @@
+{
+  "name": "sixlabs",
+  "displayName": "6labs",
+  "version": "0.3.0",
+  "description": "Game research for mobile game developers. Answers questions about retention, first session, timers, alliances, monetization, live events and the market in 4X games, with the source and strength of evidence for each answer.",
+  "author": {
+    "name": "6labs",
+    "url": "https://6labs.ai"
+  },
+  "license": "UNLICENSED",
+  "userConfig": {
+    "auth_code": {
+      "type": "string",
+      "title": "6labs auth code",
+      "description": "The code 6labs gave you",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "sixlabs": {
+      "type": "http",
+      "url": "https://sixlabs-plugin-qa-766976481522.us-central1.run.app/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.auth_code}"
+      }
+    }
+  }
+}

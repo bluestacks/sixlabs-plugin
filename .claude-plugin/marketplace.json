@@ -1,0 +1,12 @@
+{
+  "name": "sixlabs",
+  "description": "6labs plugins for Claude",
+  "owner": { "name": "6labs" },
+  "plugins": [
+    {
+      "name": "sixlabs",
+      "source": "./plugin",
+      "description": "Mobile game research for game developers, with sources. Needs a 6labs auth code."
+    }
+  ]
+}
