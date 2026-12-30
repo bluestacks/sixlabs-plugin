@@ -71,7 +71,7 @@ The best word matches come back even when none answers the question. Leave out w
 
 If the tool is missing, or says the auth code is missing, expired or not active, say that their 6labs access has probably ended, because it lasts up to 7 days. To renew it, they sign in to 6labs Studio, open "Add 6labs to your AI", copy the install message and paste it here. When you run that message's command, "already installed" is fine: "Configuration saved" means the new code is saved. This chat uses it after they type `/reload-plugins`, which only they can do, so ask them to. Don't say that the new code works before that.
 
-If 6labs still refuses the code after `/reload-plugins`, or still uses their old account, tell them to start a new chat and type "start sixlabs". In a terminal, they quit and reopen Claude Code first.
+If 6labs still refuses the code after `/reload-plugins`, or still uses their old account, or auto mode couldn't check the call, tell them to start a new chat and type "start sixlabs". In a terminal, they quit and reopen Claude Code first.
 
 If the tool gives another error, tell them what it says. In all these cases, don't answer from memory as if it were 6labs research.
 
