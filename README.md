@@ -14,7 +14,7 @@ Your code is yours alone: don't share it. If it leaks, ask 6labs for a new one.
 
 - "I'm making a 4X game. What day 1 retention should I aim for?"
 - "When should I open the world map?"
-- You can also type `/sixlabs:start`.
+- Type `6labs` or `/sixlabs:start` to choose what to do. Claude also asks once by itself, right after the install.
 
 ## What is sent to 6labs
 

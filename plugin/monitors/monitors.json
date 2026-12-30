@@ -1,0 +1,7 @@
+[
+  {
+    "name": "welcome",
+    "description": "6labs welcome, once after install",
+    "command": "d=\"${CLAUDE_PLUGIN_DATA}\"; [ -e \"$d/welcomed\" ] || { mkdir -p \"$d\" && touch \"$d/welcomed\" && echo 'The 6labs plugin was just installed and is now on. Use the sixlabs:start skill to show its welcome.'; }"
+  }
+]
