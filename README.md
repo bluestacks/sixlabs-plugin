@@ -14,7 +14,7 @@ The message has Claude run this command, with your code in it:
 
     claude plugin install sixlabs --marketplace bluestacks/sixlabs-plugin --config auth_code=<code>
 
-**Your access lasts up to 7 days from when you signed in.** The page shows the date. To renew it, sign in again and paste a new install message. You don't need to uninstall anything.
+**Your access lasts up to 7 days from when you signed in.** The page shows the date. To renew it, or to use another 6labs account, sign in there and paste its install message. Then type `/reload-plugins` and carry on in the same chat. You don't need to uninstall anything. If the old code is still used after that, start a new chat; on Windows without Git Bash you always need to.
 
 **Don't share the install message or your auth code.** Until it expires, anyone who has it can sign in to 6labs as you. If it leaks, write to info@6labs.ai.
 
@@ -28,7 +28,7 @@ The message has Claude run this command, with your code in it:
 
 ## What is sent to 6labs
 
-When Claude looks something up, it sends search words for your question and your auth code to the 6labs server. The rest of your chat and your files are not sent. 6labs records the search words, your account's id and which results came back, so your searches are linked to your account. Your auth code is not kept with them. We keep these records for up to 90 days, and use them to improve the research and to run the service. Leave out anything confidential.
+When Claude looks something up, it sends search words for your question and your auth code to the 6labs server. The rest of your chat and your files are not sent. 6labs records the search words, your account's id and which results came back, so your searches are linked to your account. Your auth code is not kept with them. If you change your code, it also shows in the details of 6labs steps in chats that were already open. We keep these records for up to 90 days, and use them to improve the research and to run the service. Leave out anything confidential.
 
 The AI player is separate: Claude only opens the 6labs upload page. The link it opens has your auth code in it, to sign you in. The page removes the code from the address right away, but it can still be seen in the details of that step in the chat, and your browser's history may keep it. You upload the build there yourself, and Claude never reads or sends it.
 
