@@ -14,7 +14,7 @@ The message has Claude run this command, with your code in it:
 
     claude plugin install sixlabs --marketplace bluestacks/sixlabs-plugin --config auth_code=<code>
 
-**Your access lasts up to 7 days from when you signed in.** The page shows the date. To renew it, or to use another 6labs account, sign in there and paste its install message. Then type `/reload-plugins` and carry on in the same chat. You don't need to uninstall anything. If the old code is still used after that, start a new chat; on Windows without Git Bash you always need to.
+**Your access lasts up to 7 days from when you signed in.** The page shows the date. To renew it, or to use another 6labs account, sign in there and paste its install message. Then type `/reload-plugins` and carry on in the same chat. You don't need to uninstall anything. If the old code is still used after that, start a new chat. You always need to in auto mode, and on Windows without Git Bash.
 
 **Don't share the install message or your auth code.** Until it expires, anyone who has it can sign in to 6labs as you. If it leaks, write to info@6labs.ai.
 
