@@ -1,7 +1,7 @@
 {
   "name": "sixlabs",
   "displayName": "6labs",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Game research for mobile game developers. Answers questions about retention, first session, timers, alliances, monetization, live events and the market in 4X games, with the source and strength of evidence for each answer.",
   "author": {
     "name": "6labs",
@@ -12,7 +12,7 @@
     "auth_code": {
       "type": "string",
       "title": "6labs auth code",
-      "description": "The code 6labs gave you",
+      "description": "It is in the install message on the Add 6labs to your AI page in 6labs Studio. Lasts up to 7 days.",
       "sensitive": true,
       "required": true
     }

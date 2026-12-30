@@ -4,11 +4,19 @@ Ask Claude about mobile games and get answers from 6labs research, with the sour
 
 ## Add it
 
-You need Claude Code 2.1.292 or later, and an auth code from 6labs. Paste this into Claude Code, with your code in place of `<code>`:
+You need Claude Code 2.1.292 or later, and a 6labs account.
 
-> Install the 6labs plugin for me. Run this command: `claude plugin install sixlabs --marketplace bluestacks/sixlabs-plugin --config auth_code=<code>`. Then tell me to type /reload-plugins.
+1. Sign in to 6labs Studio and open "Add 6labs to your AI".
+2. Copy the install message and paste it into Claude Code. Your auth code is already in it.
+3. Type `/reload-plugins` when Claude asks you to.
 
-Your code is yours alone: don't share it. If it leaks, ask 6labs for a new one.
+The message has Claude run this command, with your code in it:
+
+    claude plugin install sixlabs --marketplace bluestacks/sixlabs-plugin --config auth_code=<code>
+
+**Your access lasts up to 7 days from when you signed in.** The page shows the date. To renew it, sign in again and paste a new install message. You don't need to uninstall anything.
+
+**Don't share the install message or your auth code.** Until it expires, anyone who has it can sign in to 6labs as you. If it leaks, write to info@6labs.ai.
 
 ## Try it
 
@@ -18,7 +26,7 @@ Your code is yours alone: don't share it. If it leaks, ask 6labs for a new one.
 
 ## What is sent to 6labs
 
-When Claude looks something up, it sends search words for your question and your auth code to the 6labs server. The rest of your chat and your files are not sent. 6labs records the search words, the name of your code and which results came back, and keeps them for up to 90 days. We use them to improve the research and to run the service. Leave out anything confidential.
+When Claude looks something up, it sends search words for your question and your auth code to the 6labs server. The rest of your chat and your files are not sent. 6labs records the search words, your account's id and which results came back, so your searches are linked to your account. Your auth code is not kept with them. We keep these records for up to 90 days, and use them to improve the research and to run the service. Leave out anything confidential.
 
 ## What this version does not do
 

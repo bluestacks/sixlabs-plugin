@@ -6,7 +6,7 @@
     {
       "name": "sixlabs",
       "source": "./plugin",
-      "description": "Mobile game research for game developers, with sources. Needs a 6labs auth code."
+      "description": "Mobile game research for game developers, with sources. Needs a 6labs account."
     }
   ]
 }
