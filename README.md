@@ -6,7 +6,7 @@ Ask Claude about mobile games and get answers from 6labs research, with the sour
 
 You need Claude Code 2.1.292 or later, and an auth code from 6labs. Paste this into Claude Code, with your code in place of `<code>`:
 
-> Install the 6labs plugin for me. Run this command: `claude plugin install sixlabs --marketplace bluestacks/sixlabs-plugin --config auth_code=<code>`. Then tell me to type /reload-plugins.
+> Install the 6labs plugin for me. Run this command: `claude plugin install sixlabs --marketplace bluestacks/sixlabs-plugin --config auth_code=<code>`. Then tell me to type /reload-plugins, and 6labs after that.
 
 Your code is yours alone: don't share it. If it leaks, ask 6labs for a new one.
 
@@ -14,7 +14,7 @@ Your code is yours alone: don't share it. If it leaks, ask 6labs for a new one.
 
 - "I'm making a 4X game. What day 1 retention should I aim for?"
 - "When should I open the world map?"
-- Type `6labs` or `/sixlabs:start` to choose what to do. Claude also asks once by itself, right after the install.
+- Type `6labs` or `/sixlabs:start` to choose what to do.
 
 ## What is sent to 6labs
 
