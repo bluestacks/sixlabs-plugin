@@ -22,12 +22,16 @@ The message has Claude run this command, with your code in it:
 
 - "I'm making a 4X game. What day 1 retention should I aim for?"
 - "When should I open the world map?"
-- You can also type `/sixlabs:start`.
+- Type `/sixlabs:start` to choose who you need:
+  - **Genre analyst:** ask about retention, pricing, live events and what top games do.
+  - **AI player:** opens 6labs, where you upload your Android build and watch an AI player play it.
 
 ## What is sent to 6labs
 
 When Claude looks something up, it sends search words for your question and your auth code to the 6labs server. The rest of your chat and your files are not sent. 6labs records the search words, your account's id and which results came back, so your searches are linked to your account. Your auth code is not kept with them. We keep these records for up to 90 days, and use them to improve the research and to run the service. Leave out anything confidential.
 
+The AI player is separate: Claude only opens the 6labs upload page. The link it opens has your auth code in it, to sign you in. The page removes the code from the address right away, but it can still be seen in the details of that step in the chat, and your browser's history may keep it. You upload the build there yourself, and Claude never reads or sends it.
+
 ## What this version does not do
 
-It can't test your game, look at your own players, or remember your game.
+It can't look at your own players or remember your game. The AI player runs on 6labs, not in this chat, so Claude can't see its runs.
